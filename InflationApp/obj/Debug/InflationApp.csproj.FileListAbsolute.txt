@@ -1,0 +1,7 @@
+C:\Users\jmdec\source\repos\InflationApp\InflationApp\bin\Debug\InflationApp.exe.config
+C:\Users\jmdec\source\repos\InflationApp\InflationApp\bin\Debug\InflationApp.exe
+C:\Users\jmdec\source\repos\InflationApp\InflationApp\bin\Debug\InflationApp.pdb
+C:\Users\jmdec\source\repos\InflationApp\InflationApp\obj\Debug\InflationApp.csproj.AssemblyReference.cache
+C:\Users\jmdec\source\repos\InflationApp\InflationApp\obj\Debug\InflationApp.csproj.CoreCompileInputs.cache
+C:\Users\jmdec\source\repos\InflationApp\InflationApp\obj\Debug\InflationApp.exe
+C:\Users\jmdec\source\repos\InflationApp\InflationApp\obj\Debug\InflationApp.pdb
